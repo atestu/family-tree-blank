@@ -1,0 +1,19 @@
+# A filled-in tree holds the names and birth dates of living people. It stays on the computer.
+# This list is not enough to protect a family. app/data.js holds the whole tree and research/core.json the living people;
+# both are part of the blank copy, like seeds.md, fr.json and settings.json, so git still picks up what is written in them.
+/*.html
+/*.png
+/*.jpg
+/*.jpeg
+/*.heic
+/*.pdf
+/app/photos/*
+!/app/photos/.gitkeep
+/research/lines/*
+!/research/lines/.gitkeep
+/research/verify/*
+!/research/verify/.gitkeep
+/scans/
+
+.DS_Store
+__pycache__/

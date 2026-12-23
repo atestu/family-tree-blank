@@ -1,0 +1,16 @@
+{
+  "family": "",
+  "region": "",
+  "area": "",
+  "language": "fr",
+  "departments": [],
+  "centre": { "name": "Paris", "lat": 48.86, "lon": 2.35 },
+  "towns": [],
+  "merged": {},
+  "events": [
+    [1792, 1806, "De 1792 à 1805 : les mairies prennent le relais de l'Église pour les naissances, mariages et décès, et les actes suivent le calendrier républicain"],
+    [1870, 1871, "1870-1871 : guerre franco-prussienne"],
+    [1914, 1918, "1914-1918 : Première Guerre mondiale"],
+    [1939, 1945, "1939-1945 : Seconde Guerre mondiale"]
+  ]
+}

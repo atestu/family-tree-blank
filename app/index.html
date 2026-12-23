@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Arbre de famille</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+  <a class="home" href="#tree">Arbre de famille</a>
+  <button type="button" class="menu" id="menu" aria-expanded="false" aria-controls="tabs">Menu</button>
+  <div class="lines" id="lines" role="group" aria-label="Les branches de la famille"></div>
+  <nav class="tabs" id="tabs" aria-label="Vues">
+    <a href="#tree">Arbre<small>les personnes, de parent en enfant</small></a>
+    <a href="#records">Documents<small>les actes lus et recopiés</small></a>
+    <a href="#timeline">Chronologie<small>qui a vécu quand</small></a>
+    <a href="#places">Lieux<small>la carte des villages</small></a>
+    <a href="#graves">Où ils reposent<small>la carte et les photos des tombes</small></a>
+    <a href="#summary">Résumé<small>l'histoire de la famille</small></a>
+    <label class="check"><input type="checkbox" class="hide" autocomplete="off"> Masquer les proches vivants</label>
+  </nav>
+  <div class="find">
+    <label class="sr" for="q">Rechercher une personne, un lieu ou un document</label>
+    <input id="q" type="search" placeholder="Chercher un nom ou un village" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="hits" aria-autocomplete="list">
+    <ul id="hits" role="listbox" aria-label="Résultats" hidden></ul>
+  </div>
+</header>
+
+<main>
+  <section id="view-tree" class="view" aria-label="Arbre">
+    <svg id="fan" role="group" aria-label="Éventail des ancêtres"></svg>
+    <div class="tools">
+      <button type="button" id="simple" hidden>Vue simple</button>
+      <label for="gens">Générations</label>
+      <select id="gens"></select>
+      <div class="zoom" role="group" aria-label="Zoom">
+        <button type="button" id="zout" aria-label="Dézoomer">−</button>
+        <button type="button" id="zin" aria-label="Zoomer">+</button>
+        <button type="button" id="zfit">Tout voir</button>
+      </div>
+      <button type="button" id="home" hidden></button>
+      <label class="check"><input type="checkbox" class="hide" autocomplete="off" id="hide"> Masquer les proches vivants</label>
+      <dl class="key">
+        <div><dt><i class="k-solid"></i></dt><dd>Nommé dans un acte, ou donné par la famille</dd></div>
+        <div><dt><i class="k-hatch"></i></dt><dd>Probable ou incertain, non prouvé</dd></div>
+        <div><dt><i class="k-blank"></i></dt><dd>Pas encore trouvé</dd></div>
+      </dl>
+    </div>
+    <div id="walk"></div>
+    <button type="button" id="wide" hidden>Voir l'arbre en éventail</button>
+  </section>
+  <section id="view-records" class="view page" aria-label="Documents" hidden></section>
+  <section id="view-timeline" class="view page" aria-label="Chronologie" hidden></section>
+  <section id="view-places" class="view" aria-label="Lieux" hidden></section>
+  <section id="view-graves" class="view" aria-label="Où ils reposent" hidden></section>
+  <section id="view-summary" class="view page" aria-label="Résumé" hidden></section>
+  <aside id="panel" aria-label="Personne" hidden></aside>
+</main>
+<nav id="bas" class="bas" aria-label="Se déplacer" hidden></nav>
+<div id="tip" role="presentation" hidden></div>
+<script src="data.js"></script>
+<script src="map.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "root": "racine",
+  "lines": [],
+  "people": [
+    { "id": "racine", "given": "Prénom", "surname": "Nom", "sex": "U", "living": true, "birthDate": "", "birthPlace": "", "fatherId": "", "motherId": "", "parentStatus": "family" }
+  ],
+  "placeAliases": {},
+  "evidence": [],
+  "stories": [],
+  "open": [],
+  "graves": [],
+  "lost": []
+}
