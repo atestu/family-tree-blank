@@ -2,6 +2,8 @@
 
 Tested in December 2026. Add each new archive here once one record has been read with it.
 
+For American records, see `research/archives-usa.md`.
+
 ## Everywhere in France
 
 - **Civil registers** start in 1792-93; parish registers (baptisms, marriages, burials) before that. Births and marriages are usually online up to about 1900-1925, depending on the department. `Tables décennales` are ten-year name indexes: use them first to find the date.

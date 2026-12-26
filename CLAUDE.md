@@ -23,7 +23,7 @@ First check that this is a copy made for one family. If the folder still has a `
 2. Fill in `research/settings.json` and `research/core.json` (formats in `research/FORMAT.md`). Write what the family said, with its date, in `research/seeds.md`.
 3. If the language is not French, translate the app before researching (see "Language").
 4. Run `python3 -I research/make_map.py`, then `python3 -I research/build.py`. Show the user the small tree. Outside France, leave `departments` empty and see the top of `make_map.py`, or go without a map: the app works without one.
-5. Read `research/archives.md`. If the department is not in it, work out how its archive behaves with one easy record, and write that down there before sending any other agent.
+5. Read `research/archives.md` (for the United States, `research/archives-usa.md`). If the department is not in it, work out how its archive behaves with one easy record, and write that down there before sending any other agent.
 6. Research **one grandparent's line**, show it, then do the others.
 
 ## Researching a line
